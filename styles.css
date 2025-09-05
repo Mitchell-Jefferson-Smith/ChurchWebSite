@@ -1,0 +1,62 @@
+/* Navigation Menu Styles */
+
+#nav_menu ul{ list-style-type: none;}
+#nav_menu ul li{ float: left;}
+#nav_menu ul{
+    padding: 1em 0;
+}
+#nav_menu ul li a{
+    text-align: center;
+    display: block;
+    width: 120px;
+    padding: 1em 0;
+    background-color: aqua;
+    color: black;
+    font-weight: bold;
+    border-right: 2px solid white;
+}
+#nav_menu ul li a.lstitrm{
+    border-right: none;
+}
+#nav_menu ul li a.current{
+    color: rgb(0, 138, 21);
+}
+#nav_menu ul li a:hover{
+    background-color: blue;
+    color: white;
+}
+
+/*front page image or video styles*/
+
+
+/* infomation boxes styles */
+
+main#info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+
+#information {
+    background-color: lightgrey;
+    text-align: center;
+
+}
+
+
+/*line skip*/
+br{
+    clear: both;
+}
+
+h1 {
+    background-color: lightgrey;
+}
+
+footer {
+    background-color: lightgrey;
+    text-align: center;
+    padding: 1em 0;
+    margin-top: 20px;
+}
